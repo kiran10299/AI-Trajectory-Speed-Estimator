@@ -5,11 +5,14 @@
 </p>
 
 <p align="center">
+  <a href="https://kiran10299.github.io/speed-trap.html"><img alt="Live Browser Lab" src="https://img.shields.io/badge/Live%20Browser%20Lab-Try%20Speed%20Radar-f59e0b?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
   <img alt="Python" src="https://img.shields.io/badge/Python-3.9+-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
   <img alt="Tracking" src="https://img.shields.io/badge/Tracking-Centroid%20%26%20Trajectory-22D3EE?style=for-the-badge"/>
   <img alt="Speed" src="https://img.shields.io/badge/Velocity-Calibrated%20Gates-orange?style=for-the-badge"/>
 </p>
+
+> **Try it in your browser with zero install:** Calibrate virtual speed gates, toggle JET traffic heatmaps, and clock speeders at **[kiran10299.github.io/speed-trap.html](https://kiran10299.github.io/speed-trap.html)**!
 
 ---
 
